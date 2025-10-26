@@ -1,0 +1,249 @@
+/**
+ * responsive.css
+ * Media queries y diseño responsive para diferentes dispositivos
+ */
+
+/* ===== TABLETS (max-width: 992px) ===== */
+@media (max-width: 992px) {
+    .app-container {
+        max-width: 100%;
+        padding: 0 var(--spacing-lg);
+    }
+
+    .main-card {
+        padding: var(--spacing-xxl);
+    }
+
+    .result-grade {
+        font-size: 3.5rem;
+    }
+}
+
+/* ===== MÓVILES GRANDES (max-width: 768px) ===== */
+@media (max-width: 768px) {
+    body {
+        padding: var(--spacing-md) 0;
+    }
+
+    .header {
+        padding: var(--spacing-lg);
+    }
+
+    .header h1 {
+        font-size: var(--font-size-xlarge);
+    }
+
+    .header .subtitle {
+        font-size: var(--font-size-normal);
+    }
+
+    .ugb-logo {
+        width: 50px;
+        height: 50px;
+        font-size: var(--font-size-large);
+    }
+
+    .main-card {
+        padding: var(--spacing-lg);
+        border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+    }
+
+    .section-title {
+        font-size: var(--font-size-normal);
+    }
+
+    .grade-card {
+        padding: var(--spacing-md);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .grade-card-title {
+        font-size: var(--font-size-normal);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+
+    .percentage-badge {
+        margin-left: 0;
+    }
+
+    .btn-calculate,
+    .btn-reset {
+        width: 100%;
+        margin-bottom: var(--spacing-sm);
+        padding: 12px 30px;
+        font-size: var(--font-size-normal);
+    }
+
+    .result-card {
+        padding: var(--spacing-lg);
+        margin-top: var(--spacing-lg);
+        border-radius: var(--border-radius-lg);
+    }
+
+    .result-grade {
+        font-size: 3rem;
+    }
+
+    .result-status {
+        font-size: var(--font-size-large);
+        padding: var(--spacing-sm) var(--spacing-lg);
+    }
+
+    .breakdown-section {
+        padding: var(--spacing-md);
+    }
+}
+
+/* ===== MÓVILES PEQUEÑOS (max-width: 576px) ===== */
+@media (max-width: 576px) {
+    .app-container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    .header {
+        padding: var(--spacing-md);
+        border-radius: var(--border-radius-md) var(--border-radius-md) 0 0;
+    }
+
+    .header h1 {
+        font-size: var(--font-size-large);
+    }
+
+    .ugb-logo {
+        width: 45px;
+        height: 45px;
+        font-size: var(--font-size-normal);
+        margin-bottom: var(--spacing-sm);
+    }
+
+    .main-card {
+        padding: var(--spacing-md);
+    }
+
+    .section-title {
+        font-size: var(--font-size-small);
+        margin-bottom: var(--spacing-md);
+    }
+
+    .form-control,
+    .form-select {
+        padding: 10px 12px;
+        font-size: var(--font-size-small);
+    }
+
+    .grade-card {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .grade-card-title {
+        font-size: var(--font-size-small);
+    }
+
+    .percentage-badge {
+        font-size: 0.75rem;
+        padding: 4px 12px;
+    }
+
+    .btn-calculate,
+    .btn-reset {
+        padding: 10px 20px;
+        font-size: var(--font-size-small);
+    }
+
+    .result-card {
+        padding: var(--spacing-md);
+    }
+
+    .result-title {
+        font-size: var(--font-size-normal);
+    }
+
+    .result-grade {
+        font-size: 2.5rem;
+        margin: var(--spacing-md) 0;
+    }
+
+    .result-status {
+        font-size: var(--font-size-normal);
+        padding: var(--spacing-xs) var(--spacing-md);
+    }
+
+    .breakdown-section h5 {
+        font-size: var(--font-size-small);
+    }
+
+    .breakdown-section small {
+        font-size: 0.7rem;
+    }
+
+    .breakdown-section .row > div {
+        font-size: var(--font-size-small);
+    }
+
+    .footer {
+        font-size: var(--font-size-small);
+        margin-top: var(--spacing-lg);
+    }
+}
+
+/* ===== LANDSCAPE MODE EN MÓVILES ===== */
+@media (max-width: 768px) and (orientation: landscape) {
+    body {
+        padding: var(--spacing-sm) 0;
+    }
+
+    .header {
+        padding: var(--spacing-md);
+    }
+
+    .ugb-logo {
+        width: 40px;
+        height: 40px;
+        font-size: var(--font-size-normal);
+    }
+
+    .main-card {
+        padding: var(--spacing-md);
+    }
+
+    .result-grade {
+        font-size: 2.5rem;
+    }
+}
+
+/* ===== IMPRESIÓN ===== */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .app-container {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .header,
+    .main-card {
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .btn-calculate,
+    .btn-reset {
+        display: none;
+    }
+
+    .grade-card {
+        page-break-inside: avoid;
+    }
+
+    .result-card {
+        page-break-inside: avoid;
+        background: white;
+        color: black;
+        border: 2px solid var(--ugb-primary);
+    }
+}

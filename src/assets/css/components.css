@@ -1,0 +1,205 @@
+/**
+ * components.css
+ * Componentes específicos del Sistema de Calificaciones UGB
+ */
+
+/* ===== HEADER ===== */
+.header {
+    background: var(--card-bg);
+    border-radius: var(--border-radius-xl) var(--border-radius-xl) 0 0;
+    padding: var(--spacing-xxl);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    animation: fadeIn var(--transition-slow);
+}
+
+.header h1 {
+    color: var(--ugb-primary);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-xxlarge);
+    margin-bottom: var(--spacing-sm);
+}
+
+.header .subtitle {
+    color: var(--ugb-accent);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--font-size-large);
+}
+
+.ugb-logo {
+    width: 80px;
+    height: 80px;
+    background: var(--ugb-secondary);
+    border-radius: var(--border-radius-round);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-xlarge);
+    color: var(--ugb-primary);
+    margin-bottom: var(--spacing-lg);
+    border: 3px solid var(--ugb-primary);
+}
+
+/* ===== MAIN CARD ===== */
+.main-card {
+    background: var(--card-bg);
+    color: var(--text-primary);
+    border-radius: 0 0 var(--border-radius-xl) var(--border-radius-xl);
+    padding: 40px;
+    box-shadow: var(--shadow-lg);
+    animation: slideIn var(--transition-slow);
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+    color: var(--ugb-primary);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-large);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 3px solid var(--ugb-secondary);
+    display: inline-block;
+}
+
+/* ===== GRADE CARDS ===== */
+.grade-card {
+    background: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    border-left: 5px solid var(--ugb-secondary);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+    animation: slideInLeft var(--transition-slow);
+}
+
+.grade-card:hover {
+    transform: translateX(5px);
+    box-shadow: var(--shadow-md);
+}
+
+.grade-card-title {
+    color: var(--ugb-primary);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-large);
+    margin-bottom: var(--spacing-lg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.percentage-badge {
+    background: var(--ugb-secondary);
+    color: var(--ugb-dark);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-small);
+    display: inline-block;
+}
+
+/* ===== BOTONES ===== */
+.btn-calculate {
+    background: linear-gradient(135deg, var(--ugb-accent) 0%, var(--ugb-primary) 100%);
+    color: var(--text-light);
+    border: none;
+    border-radius: var(--border-radius-md);
+    padding: 15px 40px;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-large);
+    transition: all var(--transition-normal);
+    box-shadow: 0 4px 15px rgba(0, 90, 156, 0.3);
+}
+
+.btn-calculate:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 90, 156, 0.4);
+    background: linear-gradient(135deg, var(--ugb-primary) 0%, var(--ugb-dark) 100%);
+}
+
+.btn-calculate:active {
+    transform: translateY(0);
+}
+
+.btn-reset {
+    background: var(--card-bg);
+    color: var(--ugb-primary);
+    border: 2px solid var(--ugb-primary);
+    border-radius: var(--border-radius-md);
+    padding: 15px 40px;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-large);
+    transition: all var(--transition-normal);
+}
+
+.btn-reset:hover {
+    background: var(--ugb-primary);
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+.btn-reset:active {
+    transform: translateY(0);
+}
+
+/* ===== RESULT CARD ===== */
+.result-card {
+    background: linear-gradient(135deg, var(--ugb-primary) 0%, var(--ugb-accent) 100%);
+    color: var(--text-light);
+    border-radius: var(--border-radius-xl);
+    padding: var(--spacing-xxl);
+    text-align: center;
+    margin-top: var(--spacing-xxl);
+    box-shadow: 0 10px 30px rgba(0, 51, 102, 0.4);
+    animation: slideIn var(--transition-slow);
+}
+
+.result-title {
+    font-size: var(--font-size-large);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-lg);
+    opacity: 0.9;
+}
+
+.result-grade {
+    font-size: var(--font-size-display);
+    font-weight: var(--font-weight-bold);
+    margin: var(--spacing-lg) 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.result-status {
+    font-size: var(--font-size-xlarge);
+    font-weight: var(--font-weight-semibold);
+    padding: var(--spacing-sm) var(--spacing-xxl);
+    border-radius: 30px;
+    display: inline-block;
+    margin-top: var(--spacing-lg);
+}
+
+.status-approved {
+    background: var(--ugb-success);
+}
+
+.status-failed {
+    background: var(--ugb-danger);
+}
+
+.breakdown-section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    color: var(--text-light);
+    margin-top: var(--spacing-xxl);
+    font-weight: var(--font-weight-medium);
+    animation: fadeIn var(--transition-slow);
+}
+
+.footer p {
+    margin: var(--spacing-sm) 0;
+}

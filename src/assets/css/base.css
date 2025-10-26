@@ -1,0 +1,164 @@
+/**
+ * base.css
+ * Estilos base y reset para el Sistema de Calificaciones UGB
+ */
+
+/* Reset y Box Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: var(--font-primary);
+    background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+    min-height: 100vh;
+    padding: var(--spacing-lg) 0;
+    color: var(--text-primary);
+}
+
+/* Container Principal */
+.app-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* Formularios */
+.form-label {
+    color: var(--ugb-dark);
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-sm);
+    display: block;
+}
+
+.form-control,
+.form-select {
+    border: 2px solid #E0E0E0;
+    border-radius: var(--border-radius-sm);
+    padding: 12px 15px;
+    transition: all var(--transition-normal);
+    font-family: var(--font-primary);
+    width: 100%;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--ugb-accent);
+    box-shadow: 0 0 0 0.2rem rgba(0, 90, 156, 0.25);
+    outline: none;
+}
+
+/* Input Groups */
+.input-group-text {
+    background: var(--ugb-secondary);
+    border: 2px solid var(--ugb-secondary);
+    color: var(--ugb-dark);
+    font-weight: var(--font-weight-semibold);
+}
+
+/* Botones Base */
+button {
+    cursor: pointer;
+    border: none;
+    font-family: var(--font-primary);
+    transition: all var(--transition-normal);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Links */
+a {
+    color: var(--ugb-accent);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+a:hover {
+    color: var(--ugb-primary);
+}
+
+/* Alertas Personalizadas */
+.alert-custom {
+    border-radius: var(--border-radius-lg);
+    border: none;
+    padding: 15px 20px;
+    font-weight: var(--font-weight-medium);
+}
+
+/* Animaciones Globales */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Utilidades */
+.text-center {
+    text-align: center;
+}
+
+.text-start {
+    text-align: left;
+}
+
+.text-end {
+    text-align: right;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.gap-3 {
+    gap: var(--spacing-md);
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+/* Margins y Paddings */
+.mb-2 { margin-bottom: var(--spacing-sm); }
+.mb-3 { margin-bottom: var(--spacing-md); }
+.mb-4 { margin-bottom: var(--spacing-lg); }
+.mt-3 { margin-top: var(--spacing-md); }
+.mt-4 { margin-top: var(--spacing-lg); }
